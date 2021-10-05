@@ -6,7 +6,6 @@ When creating a new release then these are the normal steps one should take. The
 1. Check and update in the Modelica Library
    - _version_ and _date_: following annotations in the `VehicleInterfaces` (or main `package.mo`):
       - version
-      - versionBuild
       - versionDate
       - dateModified
    - _library description_ in the `VehicleInterfaces` (or main `package.mo`):
