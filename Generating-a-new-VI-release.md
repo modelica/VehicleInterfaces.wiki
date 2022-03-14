@@ -36,7 +36,7 @@ When creating a new release then these are the normal steps one should take. The
   	```
 8. Double check the created zip file and if satisfied push the tag to upstream
 	```sh
-	$ git push origin v4.0.0
+	$ git push origin v2.0.0
   	```
 9. The directories inside the zip archive need to be renamed:
 	- `VehicleInterfaces` &rarr; `VehicleInterfaces 2.0.0`
